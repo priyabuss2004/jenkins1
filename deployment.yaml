@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: restapi-container
-        image: priya123456/springapi:6
+        image: priya123456/springapi:8
         ports:
         - containerPort: 7000
 ---
